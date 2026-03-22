@@ -1,0 +1,46 @@
+/* Notification System */
+.notification {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px 30px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 500;
+    z-index: 10000;
+    max-width: 400px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    opacity: 0;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.notification.show {
+    transform: translate(-50%, -50%);
+    opacity: 1;
+}
+
+.notification.success {
+    background: var(--success);
+}
+
+.notification.error {
+    background: var(--error);
+}
+
+.notification.warning {
+    background: var(--warning);
+}
+
+.notification-close {
+    float: right;
+    margin-left: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.notification-close:hover {
+    opacity: 1;
+}

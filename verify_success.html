@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verifikacija Uspešna - RenoviranjeDoma.rs</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/notifications.css">
+    <style>
+        .verify-container {
+            max-width: 500px;
+            margin: 100px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .success-icon {
+            font-size: 60px;
+            color: var(--success);
+            margin-bottom: 20px;
+        }
+        .verify-container h1 {
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+        .verify-container p {
+            color: #666;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .login-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+        }
+        .login-btn:hover {
+            background: #e56a00;
+        }
+    </style>
+</head>
+<body>
+    <div class="verify-container">
+        <div class="success-icon">✓</div>
+        <h1>Uspešna Verifikacija!</h1>
+        <p>Vaš nalog je uspešno verifikovan.</p>
+        <p>Sada se možete prijaviti na sistem.</p>
+        <a href="/index.php" class="login-btn">Prijavi se</a>
+    </div>
+</body>
+</html>

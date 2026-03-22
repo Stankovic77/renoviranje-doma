@@ -1,0 +1,321 @@
+[21-Mar-2026 20:57:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp2\htdocs\php\login.php:21
+Stack trace:
+#0 {main}
+  thrown in C:\xampp2\htdocs\php\login.php on line 21
+[21-Mar-2026 21:11:19 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xampp2\htdocs\php\register.php on line 14
+[21-Mar-2026 21:11:19 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xampp2\php\PEAR') in C:\xampp2\htdocs\php\register.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp2\htdocs\php\register.php on line 14
+[21-Mar-2026 21:11:37 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xampp2\htdocs\php\register.php on line 14
+[21-Mar-2026 21:11:37 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xampp2\php\PEAR') in C:\xampp2\htdocs\php\register.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp2\htdocs\php\register.php on line 14
+[21-Mar-2026 21:14:35 Europe/Berlin] PHP Warning:  require(/Vendor/PHPMailer-7.0.2/src/Exception.php): Failed to open stream: No such file or directory in C:\xampp2\htdocs\php\register.php on line 14
+[21-Mar-2026 21:14:35 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '/Vendor/PHPMailer-7.0.2/src/Exception.php' (include_path='C:\xampp2\php\PEAR') in C:\xampp2\htdocs\php\register.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp2\htdocs\php\register.php on line 14
+[21-Mar-2026 22:35:01 Europe/Berlin] Mailer Error: Invalid address:  (to): marko
+[21-Mar-2026 22:41:49 Europe/Berlin] Mailer Error: SMTP Error: Could not authenticate.
+[21-Mar-2026 22:44:36 Europe/Berlin] Mailer Error: SMTP Error: Could not authenticate.
+[21-Mar-2026 22:49:55 Europe/Berlin] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 5b1f17b1804b1-486fe7d6c54sm377230185e9.4 - gsmtp
+
+[21-Mar-2026 22:49:55 Europe/Berlin] CLIENT -> SERVER: EHLO localhost
+
+[21-Mar-2026 22:49:55 Europe/Berlin] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [109.245.131.171]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Mar-2026 22:49:55 Europe/Berlin] CLIENT -> SERVER: STARTTLS
+
+[21-Mar-2026 22:49:55 Europe/Berlin] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[21-Mar-2026 22:49:55 Europe/Berlin] CLIENT -> SERVER: EHLO localhost
+
+[21-Mar-2026 22:49:55 Europe/Berlin] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [109.245.131.171]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Mar-2026 22:49:55 Europe/Berlin] CLIENT -> SERVER: AUTH LOGIN
+
+[21-Mar-2026 22:49:55 Europe/Berlin] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[21-Mar-2026 22:49:55 Europe/Berlin] CLIENT -> SERVER: [credentials hidden]
+[21-Mar-2026 22:49:55 Europe/Berlin] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[21-Mar-2026 22:49:55 Europe/Berlin] CLIENT -> SERVER: [credentials hidden]
+[21-Mar-2026 22:49:56 Europe/Berlin] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe7d6c54sm377230185e9.4 - gsmtp
+
+[21-Mar-2026 22:49:56 Europe/Berlin] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe7d6c54sm377230185e9.4 - gsmtp
+
+[21-Mar-2026 22:49:56 Europe/Berlin] SMTP Error: Could not authenticate.
+[21-Mar-2026 22:49:56 Europe/Berlin] CLIENT -> SERVER: QUIT
+
+[21-Mar-2026 22:49:56 Europe/Berlin] SERVER -> CLIENT: 221 2.0.0 closing connection 5b1f17b1804b1-486fe7d6c54sm377230185e9.4 - gsmtp
+
+[21-Mar-2026 22:49:56 Europe/Berlin] SMTP Error: Could not authenticate.
+[21-Mar-2026 22:49:56 Europe/Berlin] Mailer Error: SMTP Error: Could not authenticate.
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 5b1f17b1804b1-486fe80a0b1sm75038045e9.0 - gsmtp
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: EHLO localhost
+
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [109.245.131.171]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: STARTTLS
+
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: EHLO localhost
+
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [109.245.131.171]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: AUTH LOGIN
+
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: [credentials hidden]
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: [credentials hidden]
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: MAIL FROM:<info@tvojdomen.rs>
+
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 250 2.1.0 OK 5b1f17b1804b1-486fe80a0b1sm75038045e9.0 - gsmtp
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: RCPT TO:<emilijamilovic444@gmail.com>
+
+[21-Mar-2026 22:51:39 Europe/Berlin] SERVER -> CLIENT: 250 2.1.5 OK 5b1f17b1804b1-486fe80a0b1sm75038045e9.0 - gsmtp
+
+[21-Mar-2026 22:51:39 Europe/Berlin] CLIENT -> SERVER: DATA
+
+[21-Mar-2026 22:51:40 Europe/Berlin] SERVER -> CLIENT: 354 Go ahead 5b1f17b1804b1-486fe80a0b1sm75038045e9.0 - gsmtp
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: Date: Sat, 21 Mar 2026 22:51:39 +0100
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: To: markos <emilijamilovic444@gmail.com>
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: From: Tvoj sajt <info@tvojdomen.rs>
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: Subject: Verifikacija email-a
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: Message-ID: <9X0dPdWp3CDfld9vNAI9icNfci2BFocHiS2o1VnIZ3k@localhost>
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.2 (https://github.com/PHPMailer/PHPMailer)
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: MIME-Version: 1.0
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: 
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: Zdravo markos,<br>Kliknite na link da verifikujete nalog: <a href='https://tvojdomen.rs/php/verify.php?code=f7372b142ecea388b512de9ef58ac3f554bf6a13dab1295c03c4346da1842df0'>https://tvojdomen.rs/php/verify.php?code=f7372b142ecea388b512de9ef58ac3f554bf6a13dab1295c03c4346da1842df0</a>
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: 
+
+[21-Mar-2026 22:51:40 Europe/Berlin] CLIENT -> SERVER: .
+
+[21-Mar-2026 22:51:41 Europe/Berlin] SERVER -> CLIENT: 250 2.0.0 OK  1774129902 5b1f17b1804b1-486fe80a0b1sm75038045e9.0 - gsmtp
+
+[21-Mar-2026 22:51:41 Europe/Berlin] CLIENT -> SERVER: QUIT
+
+[21-Mar-2026 22:51:41 Europe/Berlin] SERVER -> CLIENT: 221 2.0.0 closing connection 5b1f17b1804b1-486fe80a0b1sm75038045e9.0 - gsmtp
+
+[21-Mar-2026 22:51:41 Europe/Berlin] Email sent successfully to: emilijamilovic444@gmail.com
+[21-Mar-2026 22:54:13 Europe/Berlin] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP ffacd0b85a97d-43b644ae16fsm18433867f8f.8 - gsmtp
+
+[21-Mar-2026 22:54:13 Europe/Berlin] CLIENT -> SERVER: EHLO localhost
+
+[21-Mar-2026 22:54:13 Europe/Berlin] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [109.245.131.171]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Mar-2026 22:54:13 Europe/Berlin] CLIENT -> SERVER: STARTTLS
+
+[21-Mar-2026 22:54:14 Europe/Berlin] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: EHLO localhost
+
+[21-Mar-2026 22:54:14 Europe/Berlin] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [109.245.131.171]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: AUTH LOGIN
+
+[21-Mar-2026 22:54:14 Europe/Berlin] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: [credentials hidden]
+[21-Mar-2026 22:54:14 Europe/Berlin] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: [credentials hidden]
+[21-Mar-2026 22:54:14 Europe/Berlin] SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: MAIL FROM:<info@tvojdomen.rs>
+
+[21-Mar-2026 22:54:14 Europe/Berlin] SERVER -> CLIENT: 250 2.1.0 OK ffacd0b85a97d-43b644ae16fsm18433867f8f.8 - gsmtp
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: RCPT TO:<markostanko100@gmail.com>
+
+[21-Mar-2026 22:54:14 Europe/Berlin] SERVER -> CLIENT: 250 2.1.5 OK ffacd0b85a97d-43b644ae16fsm18433867f8f.8 - gsmtp
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: DATA
+
+[21-Mar-2026 22:54:14 Europe/Berlin] SERVER -> CLIENT: 354 Go ahead ffacd0b85a97d-43b644ae16fsm18433867f8f.8 - gsmtp
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: Date: Sat, 21 Mar 2026 22:54:13 +0100
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: To: Marko Stankovic <markostanko100@gmail.com>
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: From: Tvoj sajt <info@tvojdomen.rs>
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: Subject: Verifikacija email-a
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: Message-ID: <u9bm82DhDSaJaQWGGHpAqM0OMtuVbL3ZkrCrhAsjEfY@localhost>
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.2 (https://github.com/PHPMailer/PHPMailer)
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: MIME-Version: 1.0
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: 
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: Zdravo Marko Stankovic,<br>Kliknite na link da verifikujete nalog: <a href='http://localhost/renoviranje/php/verify.php?code=b0b70fe1164122d48cf26e70625bb6f5b69da75cccb50882708885a49bf0b7e8'>http://localhost/renoviranje/php/verify.php?code=b0b70fe1164122d48cf26e70625bb6f5b69da75cccb50882708885a49bf0b7e8</a>
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: 
+
+[21-Mar-2026 22:54:14 Europe/Berlin] CLIENT -> SERVER: .
+
+[21-Mar-2026 22:54:15 Europe/Berlin] SERVER -> CLIENT: 250 2.0.0 OK  1774130056 ffacd0b85a97d-43b644ae16fsm18433867f8f.8 - gsmtp
+
+[21-Mar-2026 22:54:15 Europe/Berlin] CLIENT -> SERVER: QUIT
+
+[21-Mar-2026 22:54:15 Europe/Berlin] SERVER -> CLIENT: 221 2.0.0 closing connection ffacd0b85a97d-43b644ae16fsm18433867f8f.8 - gsmtp
+
+[21-Mar-2026 22:54:15 Europe/Berlin] Email sent successfully to: markostanko100@gmail.com
+[21-Mar-2026 22:56:43 Europe/Berlin] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 5b1f17b1804b1-486fe68ec05sm254946505e9.0 - gsmtp
+
+[21-Mar-2026 22:56:43 Europe/Berlin] CLIENT -> SERVER: EHLO localhost
+
+[21-Mar-2026 22:56:43 Europe/Berlin] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [109.245.131.171]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Mar-2026 22:56:43 Europe/Berlin] CLIENT -> SERVER: STARTTLS
+
+[21-Mar-2026 22:56:43 Europe/Berlin] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: EHLO localhost
+
+[21-Mar-2026 22:56:44 Europe/Berlin] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [109.245.131.171]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: AUTH LOGIN
+
+[21-Mar-2026 22:56:44 Europe/Berlin] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: [credentials hidden]
+[21-Mar-2026 22:56:44 Europe/Berlin] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: [credentials hidden]
+[21-Mar-2026 22:56:44 Europe/Berlin] SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: MAIL FROM:<info@tvojdomen.rs>
+
+[21-Mar-2026 22:56:44 Europe/Berlin] SERVER -> CLIENT: 250 2.1.0 OK 5b1f17b1804b1-486fe68ec05sm254946505e9.0 - gsmtp
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: RCPT TO:<markoni.mare@gmail.com>
+
+[21-Mar-2026 22:56:44 Europe/Berlin] SERVER -> CLIENT: 250 2.1.5 OK 5b1f17b1804b1-486fe68ec05sm254946505e9.0 - gsmtp
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: DATA
+
+[21-Mar-2026 22:56:44 Europe/Berlin] SERVER -> CLIENT: 354 Go ahead 5b1f17b1804b1-486fe68ec05sm254946505e9.0 - gsmtp
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: Date: Sat, 21 Mar 2026 22:56:43 +0100
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: To: marko stankovic <markoni.mare@gmail.com>
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: From: Tvoj sajt <info@tvojdomen.rs>
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: Subject: Verifikacija email-a
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: Message-ID: <PH8xLPHEsrVklY2u5EYgqhMud3oVno3QSCg5wphYPY@localhost>
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.2 (https://github.com/PHPMailer/PHPMailer)
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: MIME-Version: 1.0
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: 
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: Zdravo marko stankovic,<br>Kliknite na link da verifikujete nalog: <a href='http://localhost/renoviranje/php/verify.php?code=46281a8da5dfdfe215d52adf4cb4f05d7a26227a78b18d34e58f0840f46531ba'>http://localhost/renoviranje/php/verify.php?code=46281a8da5dfdfe215d52adf4cb4f05d7a26227a78b18d34e58f0840f46531ba</a>
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: 
+
+[21-Mar-2026 22:56:44 Europe/Berlin] CLIENT -> SERVER: .
+
+[21-Mar-2026 22:56:45 Europe/Berlin] SERVER -> CLIENT: 250 2.0.0 OK  1774130206 5b1f17b1804b1-486fe68ec05sm254946505e9.0 - gsmtp
+
+[21-Mar-2026 22:56:45 Europe/Berlin] CLIENT -> SERVER: QUIT
+
+[21-Mar-2026 22:56:45 Europe/Berlin] SERVER -> CLIENT: 221 2.0.0 closing connection 5b1f17b1804b1-486fe68ec05sm254946505e9.0 - gsmtp
+
+[21-Mar-2026 22:56:45 Europe/Berlin] Email sent successfully to: markoni.mare@gmail.com
+[21-Mar-2026 22:59:33 Europe/Berlin] Email sent successfully to: markoni.mare@gmail.com
+[21-Mar-2026 23:02:14 Europe/Berlin] Email sent successfully to: markoni.mare@gmail.com
+[21-Mar-2026 23:04:02 Europe/Berlin] Email sent successfully to: markoni.mare@gmail.com
+[21-Mar-2026 23:15:28 Europe/Berlin] Email sent successfully to: markoni.mare@gmail.com
+[21-Mar-2026 23:18:54 Europe/Berlin] Email sent successfully to: markoni.mare@gmail.com
+[21-Mar-2026 23:32:14 Europe/Berlin] Email sent successfully to: markoni.mare@gmail.com
+[21-Mar-2026 23:39:27 Europe/Berlin] Email sent successfully to: markoni.mare@gmail.com

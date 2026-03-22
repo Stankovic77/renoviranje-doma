@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greška pri Verifikaciji - RenoviranjeDoma.rs</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/notifications.css">
+    <style>
+        .verify-container {
+            max-width: 500px;
+            margin: 100px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .error-icon {
+            font-size: 60px;
+            color: var(--error);
+            margin-bottom: 20px;
+        }
+        .verify-container h1 {
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+        .verify-container p {
+            color: #666;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .home-btn {
+            display: inline-block;
+            background: var(--dark);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+        }
+        .home-btn:hover {
+            background: #1a2e4a;
+        }
+    </style>
+</head>
+<body>
+    <div class="verify-container">
+        <div class="error-icon">✗</div>
+        <h1>Greška pri Verifikaciji</h1>
+        <p>Nevažeći verifikacioni kod ili je nalog već verifikovan.</p>
+        <p>Molimo pokušajte ponovo ili kontaktirajte podršku.</p>
+        <a href="/index.php" class="home-btn">Početna strana</a>
+    </div>
+</body>
+</html>
